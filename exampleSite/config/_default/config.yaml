@@ -1,0 +1,4 @@
+title: Example jQuery Sticky Site
+module:
+  imports:
+    - path: github.com/faetools/module-jquery-sticky
