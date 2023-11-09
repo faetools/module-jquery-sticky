@@ -1,3 +1,3 @@
-github.com/faetools/module-jquery v0.0.0-20231031001143-de22ed240092 h1:CXTGeoc9oqPdllnykpEMP6a8JMQ4GvwjFBiAgSMJRCw=
-github.com/faetools/module-jquery v0.0.0-20231031001143-de22ed240092/go.mod h1:4ASvtSUw2HdVpHGWMQxCVQzIw4PLF0vBilUrw3q2khc=
-github.com/faetools/module-js-bundler v0.0.0-20231031001131-5b010b1b241b/go.mod h1:uQDviLl85GHkx13FoV9BvzHSHoQ1pTX29CxiWF+qzPU=
+github.com/faetools/module-jquery v0.0.0-20231109191505-323fe57bb999 h1:RG/QpX/Og0o4gxX45T+q1GjfOJZAViXaestB2Zp12zg=
+github.com/faetools/module-jquery v0.0.0-20231109191505-323fe57bb999/go.mod h1:LnGJLMPzNCtvxz+Ik8k+yV/OKA6bhl+GHxQ2Ey7Nrpo=
+github.com/faetools/module-js-bundler v0.0.0-20231109191457-fbb790cfec4c/go.mod h1:MWWLOs1GDiIiMu3CAvT8TL5vKmVw4FkQjFoedoBhRs4=

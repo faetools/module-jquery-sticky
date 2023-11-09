@@ -1,5 +1,6 @@
 github.com/faetools/module-jquery v0.0.0-20231027154918-881d9e2e1085/go.mod h1:HbeCG7aa9Vhqb/o0z9F5Y2sMD01vzdYPCzeag96cKSc=
 github.com/faetools/module-jquery v0.0.0-20231031001143-de22ed240092/go.mod h1:4ASvtSUw2HdVpHGWMQxCVQzIw4PLF0vBilUrw3q2khc=
+github.com/faetools/module-jquery v0.0.0-20231109191505-323fe57bb999/go.mod h1:LnGJLMPzNCtvxz+Ik8k+yV/OKA6bhl+GHxQ2Ey7Nrpo=
 github.com/faetools/module-js-bundler v0.0.0-20230804232448-638e3c7d35b5/go.mod h1:EvQV79t+yk0uflO/Mp622FFN13k3yenpgPoGvBzaYBM=
 github.com/faetools/module-js-bundler v0.0.0-20230806160722-17eed9b61149/go.mod h1:EvQV79t+yk0uflO/Mp622FFN13k3yenpgPoGvBzaYBM=
 github.com/faetools/module-js-bundler v0.0.0-20230806223934-30fe84480377/go.mod h1:EvQV79t+yk0uflO/Mp622FFN13k3yenpgPoGvBzaYBM=
