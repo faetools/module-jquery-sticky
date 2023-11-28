@@ -1,2 +1,2 @@
-# github.com/faetools/module-jquery v0.0.0-20231109191505-323fe57bb999
-# github.com/faetools/module-js-bundler v0.0.0-20231109191457-fbb790cfec4c
+# github.com/faetools/module-jquery v0.0.0-20231128153601-059572a01ec7
+# github.com/faetools/module-js-bundler v0.0.0-20231128153553-d87d1c60f364
