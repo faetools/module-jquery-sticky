@@ -1,6 +1,6 @@
 module github.com/faetools/module-jquery-sticky
 
-go 1.23.2
+go 1.27
 
 require (
 	github.com/faetools/module-jquery v0.0.0-20261231230147-a523e3441e0d // indirect
