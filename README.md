@@ -3,6 +3,38 @@
 
 ![Template Coverage](https://img.shields.io/badge/template_coverage-100%25-brightgreen) [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 
+<h3 align="center">Keep something in view while a page scrolls</h3>
+
+A Hugo module with [Sticky](http://stickyjs.com), a jQuery plugin that keeps a part of a page in view, such as its menu, once the visitor scrolls past it. It brings jQuery along.
+
+## Usage
+
+Import the module in the site's configuration:
+
+```yaml
+module:
+  imports:
+    - path: github.com/faetools/module-jquery-sticky
+```
+
+Load the scripts at the end of each page, with the partial of [module-js-bundler](https://github.com/faetools/module-js-bundler), which comes with it:
+
+```go-html-template
+{{ partial "footer/js" . }}
+```
+
+Then say what should stay in view, in a script of the site whose path sorts after `assets/js/jquery-sticky.js`, such as `assets/js/sticky-menu.js`:
+
+```js
+$(function () {
+	$('.menu').sticky({ topSpacing: 0 });
+});
+```
+
+## Additional Information
+
+- [**Roadmap**](docs/roadmap.md): what is planned and not yet done.
+
 ## Contributing
 
 Contributions are welcome — please open an issue or a pull request on [GitHub](https://github.com/faetools/module-jquery-sticky).
